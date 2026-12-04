@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.0](https://github.com/jbussdieker/bussdcc-plants/compare/v0.11.0...v0.12.0) (2026-12-04)
+
+
+### Features
+
+* **dependencies:** update bussdcc-framework to v0.49.0 ([c954ed4](https://github.com/jbussdieker/bussdcc-plants/commit/c954ed4c30ea8c5845d6340ade3d467c79f34c54))
+
 ## [0.11.0](https://github.com/jbussdieker/bussdcc-plants/compare/v0.10.0...v0.11.0) (2026-11-26)
 
 
