@@ -8,6 +8,12 @@ Lifecycle = Literal["annual", "biennial", "perennial"]
 DistanceUnit = Literal["in"]
 TemperatureUnit = Literal["F"]
 PlantingMethod = Literal["press", "cover_lightly", "surface", "trench"]
+GrowthStage = Literal[
+    "germination",
+    "vegetative",
+    "flowering",
+    "fruiting",
+]
 
 T = TypeVar("T")
 
@@ -177,6 +183,17 @@ class Hydration:
         default=None,
     )
 
+    def for_stage(self, stage: GrowthStage) -> HydrationTarget | None:
+        match stage:
+            case "germination":
+                return self.germination
+            case "vegetative":
+                return self.vegetative
+            case "flowering":
+                return self.flowering
+            case "fruiting":
+                return self.fruiting
+
 
 @dataclass(slots=True, kw_only=True)
 class Hardiness:
@@ -304,6 +321,17 @@ class TemperatureStages:
         nullable=True,
         default=None,
     )
+
+    def for_stage(self, stage: GrowthStage) -> TemperatureTarget | None:
+        match stage:
+            case "germination":
+                return self.germination
+            case "vegetative":
+                return self.vegetative
+            case "flowering":
+                return self.flowering
+            case "fruiting":
+                return self.fruiting
 
 
 @dataclass(slots=True, kw_only=True)
