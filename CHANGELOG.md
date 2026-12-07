@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.0](https://github.com/jbussdieker/bussdcc-plants/compare/v0.13.0...v0.14.0) (2026-12-07)
+
+
+### Features
+
+* **model:** add GrowthStage type and related methods ([c64fc74](https://github.com/jbussdieker/bussdcc-plants/commit/c64fc7481a253a034f7a6b4abf6e9fcbe154d5fb))
+
 ## [0.13.0](https://github.com/jbussdieker/bussdcc-plants/compare/v0.12.0...v0.13.0) (2026-12-04)
 
 
